@@ -1,0 +1,52 @@
+{
+  "assessment_id": "assessment-fastapi-basics-001",
+  "course_id": "course-python-fastapi-101",
+  "title": "FastAPI 基础能力检查",
+  "status": "published",
+  "questions": [
+    {
+      "id": "q-http-method",
+      "type": "single_choice",
+      "prompt": "创建一个新资源时，最常见的 HTTP 方法是什么？",
+      "options": ["GET", "POST", "DELETE", "HEAD"],
+      "answer": "POST",
+      "knowledge_point_ids": ["kp-http-resource"],
+      "max_score": 1
+    },
+    {
+      "id": "q-route-validation",
+      "type": "short_answer",
+      "prompt": "请说明为什么 API 输入校验不应只依赖前端，并给出一个 FastAPI 中的实现方式。",
+      "knowledge_point_ids": ["kp-fastapi-routing", "kp-api-contract"],
+      "max_score": 5,
+      "rubric_id": "rubric-api-validation"
+    },
+    {
+      "id": "q-tenant-boundary",
+      "type": "short_answer",
+      "prompt": "请求中带有 tenant_id 是否足以保证租户隔离？请说明服务端还应做什么。",
+      "knowledge_point_ids": ["kp-auth-tenant", "kp-data-access"],
+      "max_score": 5,
+      "rubric_id": "rubric-tenant-boundary"
+    }
+  ],
+  "rubrics": [
+    {
+      "id": "rubric-api-validation",
+      "criteria": [
+        {"id": "input-source", "description": "说明客户端输入不可信，服务端必须重新校验。", "max_score": 2},
+        {"id": "fastapi-mechanism", "description": "提到 Pydantic 请求模型或等价的服务端 Schema 校验。", "max_score": 2},
+        {"id": "failure-behavior", "description": "说明非法输入应返回稳定错误，而不是写入数据。", "max_score": 1}
+      ]
+    },
+    {
+      "id": "rubric-tenant-boundary",
+      "criteria": [
+        {"id": "server-identity", "description": "说明租户应从服务端认证上下文获得。", "max_score": 2},
+        {"id": "query-filter", "description": "说明仓储/查询需要带租户过滤。", "max_score": 2},
+        {"id": "negative-test", "description": "说明需要跨租户负向测试。", "max_score": 1}
+      ]
+    }
+  ]
+}
+

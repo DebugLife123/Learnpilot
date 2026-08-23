@@ -1,0 +1,47 @@
+{
+  "knowledge_points": [
+    {
+      "id": "kp-http-resource",
+      "name": "HTTP 资源与请求响应",
+      "description": "能够区分资源、HTTP 方法、状态码和 JSON 响应。",
+      "unit_id": "unit-http-rest",
+      "prerequisite_ids": []
+    },
+    {
+      "id": "kp-api-contract",
+      "name": "REST API 契约",
+      "description": "能够为 API 定义路径、请求、响应和错误契约。",
+      "unit_id": "unit-http-rest",
+      "prerequisite_ids": ["kp-http-resource"]
+    },
+    {
+      "id": "kp-fastapi-routing",
+      "name": "FastAPI 路由与校验",
+      "description": "能够使用路径操作、Pydantic 模型和参数校验实现接口。",
+      "unit_id": "unit-fastapi-routes",
+      "prerequisite_ids": ["kp-api-contract"]
+    },
+    {
+      "id": "kp-data-access",
+      "name": "数据访问与事务边界",
+      "description": "能够区分仓储、事务和领域规则，并实现受控数据访问。",
+      "unit_id": "unit-data-auth",
+      "prerequisite_ids": ["kp-fastapi-routing"]
+    },
+    {
+      "id": "kp-auth-tenant",
+      "name": "认证、授权与租户边界",
+      "description": "能够从服务端身份判断角色和租户，阻止越权访问。",
+      "unit_id": "unit-data-auth",
+      "prerequisite_ids": ["kp-fastapi-routing"]
+    },
+    {
+      "id": "kp-api-testing",
+      "name": "API 测试与可观测性",
+      "description": "能够为成功、失败、权限和重试路径编写测试并定位请求。",
+      "unit_id": "unit-testing-deploy",
+      "prerequisite_ids": ["kp-data-access", "kp-auth-tenant"]
+    }
+  ]
+}
+

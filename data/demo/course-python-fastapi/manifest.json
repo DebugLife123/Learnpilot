@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "course_id": "course-python-fastapi-101",
+  "title": "Python Web 开发与 FastAPI 基础",
+  "language": "zh-CN",
+  "status": "published",
+  "license": "CC-BY-4.0",
+  "source_policy": "author_created",
+  "source_note": "第一版材料由项目作者编写；后续引用官方文档时必须记录来源 URL 和许可。",
+  "unit_ids": [
+    "unit-http-rest",
+    "unit-fastapi-routes",
+    "unit-data-auth",
+    "unit-testing-deploy"
+  ],
+  "knowledge_point_file": "knowledge_points.json",
+  "assessment_file": "assessment.json",
+  "document_files": [
+    "content/01-http-rest.md",
+    "content/02-fastapi-routes.md",
+    "content/03-data-auth.md",
+    "content/04-testing-deploy.md"
+  ]
+}
+
