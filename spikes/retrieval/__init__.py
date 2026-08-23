@@ -1,2 +1,1 @@
 """Traceable retrieval baseline."""
-

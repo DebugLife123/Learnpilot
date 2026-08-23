@@ -113,4 +113,3 @@ def validate_plan_against_catalog(
     missing_targets = set(goal.target_knowledge_point_ids) - covered - set(goal.current_knowledge_point_ids)
     if missing_targets:
         raise ValueError(f"plan does not cover target points: {sorted(missing_targets)}")
-

@@ -52,4 +52,3 @@ def load_catalog() -> CourseCatalog:
         units=units,
         knowledge_points=points,
     )
-

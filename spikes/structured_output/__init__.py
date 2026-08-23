@@ -1,2 +1,1 @@
 """Structured learning-plan probe."""
-

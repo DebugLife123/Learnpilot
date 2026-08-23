@@ -74,4 +74,3 @@ def generate_baseline_plan(goal: LearningGoal, catalog: CourseCatalog) -> PlanPr
         conflicts=conflicts,
         items=items,
     )
-

@@ -106,4 +106,3 @@ prerequisites=acyclic
 1. 选定并配置一个云模型，完成 LP-003B。
 2. 修复 Python 包下载 TLS 问题，安装并评测 BGE-M3，完成 LP-004B；如果明确决定延期，需在 ADR 中记录原因和替代基线。
 3. 项目作者完成 `charter-review.md` 中的四个理解问题。
-
