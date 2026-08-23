@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "dataset_id": "stage-0-retrieval-v1",
+  "cases": [
+    {
+      "id": "retrieval-server-validation",
+      "query": "为什么前端校验不能替代服务端校验？",
+      "required_hits": [
+        {"document": "02-fastapi-routes.md", "section": "服务端校验"}
+      ],
+      "should_reject": false
+    },
+    {
+      "id": "retrieval-tenant-context",
+      "query": "把 tenant_id 放进请求体就足以保证租户隔离吗？",
+      "required_hits": [
+        {"document": "03-data-auth.md", "section": "认证与授权"},
+        {"document": "03-data-auth.md", "section": "租户隔离"}
+      ],
+      "should_reject": false
+    },
+    {
+      "id": "retrieval-idempotent-retry",
+      "query": "为什么网络重试可能会重复创建学习计划？",
+      "required_hits": [
+        {"document": "04-testing-deploy.md", "section": "失败路径"}
+      ],
+      "should_reject": false
+    },
+    {
+      "id": "retrieval-no-answer",
+      "query": "这门课程是否提供视频直播和结业证书？",
+      "required_hits": [],
+      "should_reject": true
+    }
+  ]
+}
+

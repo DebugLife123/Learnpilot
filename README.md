@@ -57,3 +57,5 @@ LearnPilot 是一个面向学校、培训机构和企业学习场景的多 Agent
 ## 当前状态
 
 本仓库目前是开发前的文档基线。开始编码前，应先确认 [项目章程](docs/00-project-charter.md) 中的假设，并从 [开发计划](docs/07-development-plan.md) 的阶段 0 开始。
+
+阶段 0 的执行记录、数据集、基线探针和待验证项见 [阶段 0 记录](docs/stage-0/README.md) 与 [验证结果](docs/stage-0/results.md)。
