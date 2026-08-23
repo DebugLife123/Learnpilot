@@ -1,0 +1,20 @@
+{
+  "goal_id": "goal-fastapi-api-001",
+  "title": "能够独立开发一个带数据库和租户权限的 FastAPI API",
+  "target_knowledge_point_ids": [
+    "kp-fastapi-routing",
+    "kp-data-access",
+    "kp-auth-tenant",
+    "kp-api-testing"
+  ],
+  "current_knowledge_point_ids": [
+    "kp-http-resource"
+  ],
+  "weekly_hours": 6,
+  "target_weeks": 4,
+  "preferences": [
+    "先理解概念，再完成小型编码练习",
+    "每个阶段包含一个可验证结果"
+  ]
+}
+
